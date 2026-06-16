@@ -1,0 +1,925 @@
+{
+  "userId": "user_demo_001",
+  "generatedFor": "2026-06-16",
+  "horizonDays": 7,
+  "summary": "（mock）这是一份为在职考生定制的 7 天冲刺规划。",
+  "weakFocus": [
+    "数量关系",
+    "判断推理"
+  ],
+  "totalLessons": 62,
+  "days": [
+    {
+      "date": "2026-06-16",
+      "weekday": 1,
+      "totalMinutes": 60,
+      "slots": [
+        {
+          "slotKind": "morning_commute",
+          "startTime": "08:00",
+          "durationMinutes": 20,
+          "lessons": [
+            {
+              "lessonId": "2026-06-16::panduan.dingyi.danrenwu::practice::0",
+              "kpId": "panduan.dingyi.danrenwu",
+              "kpName": "定义判断·单定义",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·0",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-16::shuliang.xingcheng::practice::1",
+              "kpId": "shuliang.xingcheng",
+              "kpName": "行程问题",
+              "module": "数量关系",
+              "kind": "practice",
+              "title": "闯关·1",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 7,
+              "questionCount": 3,
+              "difficulty": 3
+            },
+            {
+              "lessonId": "2026-06-16::panduan.dingyi.danrenwu::practice::2",
+              "kpId": "panduan.dingyi.danrenwu",
+              "kpName": "定义判断·单定义",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·2",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "slotKind": "lunch_break",
+          "startTime": "12:30",
+          "durationMinutes": 20,
+          "lessons": [
+            {
+              "lessonId": "2026-06-16::shuliang.xingcheng::practice::3",
+              "kpId": "shuliang.xingcheng",
+              "kpName": "行程问题",
+              "module": "数量关系",
+              "kind": "practice",
+              "title": "闯关·3",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 7,
+              "questionCount": 3,
+              "difficulty": 3
+            },
+            {
+              "lessonId": "2026-06-16::panduan.dingyi.danrenwu::practice::4",
+              "kpId": "panduan.dingyi.danrenwu",
+              "kpName": "定义判断·单定义",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·4",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-16::panduan.dingyi.danrenwu::practice::5",
+              "kpId": "panduan.dingyi.danrenwu",
+              "kpName": "定义判断·单定义",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·5",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "slotKind": "evening_focus",
+          "startTime": "21:00",
+          "durationMinutes": 30,
+          "lessons": [
+            {
+              "lessonId": "2026-06-16::shuliang.xingcheng::practice::6",
+              "kpId": "shuliang.xingcheng",
+              "kpName": "行程问题",
+              "module": "数量关系",
+              "kind": "practice",
+              "title": "闯关·6",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 7,
+              "questionCount": 3,
+              "difficulty": 3
+            },
+            {
+              "lessonId": "2026-06-16::shuliang.xingcheng::practice::7",
+              "kpId": "shuliang.xingcheng",
+              "kpName": "行程问题",
+              "module": "数量关系",
+              "kind": "practice",
+              "title": "闯关·7",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 7,
+              "questionCount": 3,
+              "difficulty": 3
+            },
+            {
+              "lessonId": "2026-06-16::panduan.dingyi.danrenwu::practice::8",
+              "kpId": "panduan.dingyi.danrenwu",
+              "kpName": "定义判断·单定义",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·8",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-16::shuliang.xingcheng::practice::9",
+              "kpId": "shuliang.xingcheng",
+              "kpName": "行程问题",
+              "module": "数量关系",
+              "kind": "practice",
+              "title": "闯关·9",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 7,
+              "questionCount": 3,
+              "difficulty": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-06-17",
+      "weekday": 2,
+      "totalMinutes": 57,
+      "slots": [
+        {
+          "slotKind": "morning_commute",
+          "startTime": "08:00",
+          "durationMinutes": 20,
+          "lessons": [
+            {
+              "lessonId": "2026-06-17::panduan.dingyi.danrenwu::review::0",
+              "kpId": "panduan.dingyi.danrenwu",
+              "kpName": "定义判断·单定义",
+              "module": "判断推理",
+              "kind": "review",
+              "title": "闯关·0",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 3,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-17::shuliang.xingcheng::review::1",
+              "kpId": "shuliang.xingcheng",
+              "kpName": "行程问题",
+              "module": "数量关系",
+              "kind": "review",
+              "title": "闯关·1",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 7,
+              "questionCount": 2,
+              "difficulty": 3
+            },
+            {
+              "lessonId": "2026-06-17::panduan.tuxing.weizhi::practice::2",
+              "kpId": "panduan.tuxing.weizhi",
+              "kpName": "图形推理·位置类",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·2",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "slotKind": "lunch_break",
+          "startTime": "12:30",
+          "durationMinutes": 20,
+          "lessons": [
+            {
+              "lessonId": "2026-06-17::panduan.tuxing.yangshi::learn::3",
+              "kpId": "panduan.tuxing.yangshi",
+              "kpName": "图形推理·样式类",
+              "module": "判断推理",
+              "kind": "learn",
+              "title": "闯关·3",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-17::panduan.tuxing.weizhi::practice::4",
+              "kpId": "panduan.tuxing.weizhi",
+              "kpName": "图形推理·位置类",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·4",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-17::panduan.tuxing.yangshi::practice::5",
+              "kpId": "panduan.tuxing.yangshi",
+              "kpName": "图形推理·样式类",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·5",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "slotKind": "evening_focus",
+          "startTime": "21:00",
+          "durationMinutes": 30,
+          "lessons": [
+            {
+              "lessonId": "2026-06-17::panduan.tuxing.weizhi::practice::6",
+              "kpId": "panduan.tuxing.weizhi",
+              "kpName": "图形推理·位置类",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·6",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-17::panduan.tuxing.yangshi::practice::7",
+              "kpId": "panduan.tuxing.yangshi",
+              "kpName": "图形推理·样式类",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·7",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-17::panduan.tuxing.weizhi::practice::8",
+              "kpId": "panduan.tuxing.weizhi",
+              "kpName": "图形推理·位置类",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·8",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-17::panduan.tuxing.yangshi::practice::9",
+              "kpId": "panduan.tuxing.yangshi",
+              "kpName": "图形推理·样式类",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·9",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-17::panduan.tuxing.weizhi::practice::10",
+              "kpId": "panduan.tuxing.weizhi",
+              "kpName": "图形推理·位置类",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·10",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-06-18",
+      "weekday": 3,
+      "totalMinutes": 61,
+      "slots": [
+        {
+          "slotKind": "morning_commute",
+          "startTime": "08:00",
+          "durationMinutes": 20,
+          "lessons": [
+            {
+              "lessonId": "2026-06-18::panduan.tuxing.weizhi::review::0",
+              "kpId": "panduan.tuxing.weizhi",
+              "kpName": "图形推理·位置类",
+              "module": "判断推理",
+              "kind": "review",
+              "title": "闯关·0",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 3,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-18::panduan.tuxing.yangshi::review::1",
+              "kpId": "panduan.tuxing.yangshi",
+              "kpName": "图形推理·样式类",
+              "module": "判断推理",
+              "kind": "review",
+              "title": "闯关·1",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 3,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-18::yanyu.pianduan.zhutiju::practice::2",
+              "kpId": "yanyu.pianduan.zhutiju",
+              "kpName": "片段阅读·主旨概括",
+              "module": "言语理解",
+              "kind": "practice",
+              "title": "闯关·2",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 6,
+              "questionCount": 4,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "slotKind": "lunch_break",
+          "startTime": "12:30",
+          "durationMinutes": 20,
+          "lessons": [
+            {
+              "lessonId": "2026-06-18::ziliao.gainian.zengzhanglu::learn::3",
+              "kpId": "ziliao.gainian.zengzhanglu",
+              "kpName": "增长率与增长量",
+              "module": "资料分析",
+              "kind": "learn",
+              "title": "闯关·3",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 6,
+              "questionCount": 4,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-18::panduan.tuxing.yangshi::practice::4",
+              "kpId": "panduan.tuxing.yangshi",
+              "kpName": "图形推理·样式类",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·4",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-18::shuliang.xingcheng::practice::5",
+              "kpId": "shuliang.xingcheng",
+              "kpName": "行程问题",
+              "module": "数量关系",
+              "kind": "practice",
+              "title": "闯关·5",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 7,
+              "questionCount": 3,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "slotKind": "evening_focus",
+          "startTime": "21:00",
+          "durationMinutes": 30,
+          "lessons": [
+            {
+              "lessonId": "2026-06-18::panduan.tuxing.yangshi::practice::6",
+              "kpId": "panduan.tuxing.yangshi",
+              "kpName": "图形推理·样式类",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·6",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-18::panduan.tuxing.weizhi::practice::7",
+              "kpId": "panduan.tuxing.weizhi",
+              "kpName": "图形推理·位置类",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·7",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-18::panduan.dingyi.danrenwu::practice::8",
+              "kpId": "panduan.dingyi.danrenwu",
+              "kpName": "定义判断·单定义",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·8",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-18::shuliang.xingcheng::practice::9",
+              "kpId": "shuliang.xingcheng",
+              "kpName": "行程问题",
+              "module": "数量关系",
+              "kind": "practice",
+              "title": "闯关·9",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 7,
+              "questionCount": 3,
+              "difficulty": 3
+            },
+            {
+              "lessonId": "2026-06-18::panduan.tuxing.yangshi::practice::10",
+              "kpId": "panduan.tuxing.yangshi",
+              "kpName": "图形推理·样式类",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·10",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-06-19",
+      "weekday": 4,
+      "totalMinutes": 61,
+      "slots": [
+        {
+          "slotKind": "morning_commute",
+          "startTime": "08:00",
+          "durationMinutes": 20,
+          "lessons": [
+            {
+              "lessonId": "2026-06-19::panduan.dingyi.danrenwu::review::0",
+              "kpId": "panduan.dingyi.danrenwu",
+              "kpName": "定义判断·单定义",
+              "module": "判断推理",
+              "kind": "review",
+              "title": "闯关·0",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 3,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-19::shuliang.xingcheng::review::1",
+              "kpId": "shuliang.xingcheng",
+              "kpName": "行程问题",
+              "module": "数量关系",
+              "kind": "review",
+              "title": "闯关·1",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 7,
+              "questionCount": 2,
+              "difficulty": 3
+            },
+            {
+              "lessonId": "2026-06-19::shuliang.gongcheng::practice::2",
+              "kpId": "shuliang.gongcheng",
+              "kpName": "工程问题",
+              "module": "数量关系",
+              "kind": "practice",
+              "title": "闯关·2",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 6,
+              "questionCount": 4,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "slotKind": "lunch_break",
+          "startTime": "12:30",
+          "durationMinutes": 20,
+          "lessons": [
+            {
+              "lessonId": "2026-06-19::yanyu.pianduan.zhutiju::review::3",
+              "kpId": "yanyu.pianduan.zhutiju",
+              "kpName": "片段阅读·主旨概括",
+              "module": "言语理解",
+              "kind": "review",
+              "title": "闯关·3",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 6,
+              "questionCount": 3,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-19::shuliang.paileizuhe::learn::4",
+              "kpId": "shuliang.paileizuhe",
+              "kpName": "排列组合",
+              "module": "数量关系",
+              "kind": "learn",
+              "title": "闯关·4",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 7,
+              "questionCount": 3,
+              "difficulty": 3
+            },
+            {
+              "lessonId": "2026-06-19::panduan.tuxing.weizhi::practice::5",
+              "kpId": "panduan.tuxing.weizhi",
+              "kpName": "图形推理·位置类",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·5",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "slotKind": "evening_focus",
+          "startTime": "21:00",
+          "durationMinutes": 30,
+          "lessons": [
+            {
+              "lessonId": "2026-06-19::ziliao.gainian.zengzhanglu::review::6",
+              "kpId": "ziliao.gainian.zengzhanglu",
+              "kpName": "增长率与增长量",
+              "module": "资料分析",
+              "kind": "review",
+              "title": "闯关·6",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 6,
+              "questionCount": 3,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-19::shuliang.gongcheng::practice::7",
+              "kpId": "shuliang.gongcheng",
+              "kpName": "工程问题",
+              "module": "数量关系",
+              "kind": "practice",
+              "title": "闯关·7",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 6,
+              "questionCount": 4,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-19::shuliang.paileizuhe::practice::8",
+              "kpId": "shuliang.paileizuhe",
+              "kpName": "排列组合",
+              "module": "数量关系",
+              "kind": "practice",
+              "title": "闯关·8",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 7,
+              "questionCount": 3,
+              "difficulty": 3
+            },
+            {
+              "lessonId": "2026-06-19::shuliang.gongcheng::practice::9",
+              "kpId": "shuliang.gongcheng",
+              "kpName": "工程问题",
+              "module": "数量关系",
+              "kind": "practice",
+              "title": "闯关·9",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 6,
+              "questionCount": 4,
+              "difficulty": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-06-20",
+      "weekday": 5,
+      "totalMinutes": 27,
+      "slots": [
+        {
+          "slotKind": "evening_focus",
+          "startTime": "21:00",
+          "durationMinutes": 30,
+          "lessons": [
+            {
+              "lessonId": "2026-06-20::panduan.tuxing.weizhi::review::0",
+              "kpId": "panduan.tuxing.weizhi",
+              "kpName": "图形推理·位置类",
+              "module": "判断推理",
+              "kind": "review",
+              "title": "闯关·0",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 3,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-20::panduan.tuxing.yangshi::review::1",
+              "kpId": "panduan.tuxing.yangshi",
+              "kpName": "图形推理·样式类",
+              "module": "判断推理",
+              "kind": "review",
+              "title": "闯关·1",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 3,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-20::changshi.zhengzhi.shijinping::learn::2",
+              "kpId": "changshi.zhengzhi.shijinping",
+              "kpName": "习近平新时代思想",
+              "module": "常识判断",
+              "kind": "learn",
+              "title": "闯关·2",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 6,
+              "questionCount": 4,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-20::ziliao.gainian.bizhong::learn::3",
+              "kpId": "ziliao.gainian.bizhong",
+              "kpName": "比重与平均数",
+              "module": "资料分析",
+              "kind": "learn",
+              "title": "闯关·3",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 6,
+              "questionCount": 4,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-20::panduan.dingyi.danrenwu::practice::4",
+              "kpId": "panduan.dingyi.danrenwu",
+              "kpName": "定义判断·单定义",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·4",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 5,
+              "questionCount": 4,
+              "difficulty": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-06-21",
+      "weekday": 6,
+      "totalMinutes": 27,
+      "slots": [
+        {
+          "slotKind": "evening_focus",
+          "startTime": "21:00",
+          "durationMinutes": 30,
+          "lessons": [
+            {
+              "lessonId": "2026-06-21::shuliang.gongcheng::review::0",
+              "kpId": "shuliang.gongcheng",
+              "kpName": "工程问题",
+              "module": "数量关系",
+              "kind": "review",
+              "title": "闯关·0",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 6,
+              "questionCount": 3,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-21::shuliang.paileizuhe::review::1",
+              "kpId": "shuliang.paileizuhe",
+              "kpName": "排列组合",
+              "module": "数量关系",
+              "kind": "review",
+              "title": "闯关·1",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 7,
+              "questionCount": 2,
+              "difficulty": 3
+            },
+            {
+              "lessonId": "2026-06-21::panduan.leibi.luoji::weakness::2",
+              "kpId": "panduan.leibi.luoji",
+              "kpName": "类比推理·逻辑关系",
+              "module": "判断推理",
+              "kind": "weakness",
+              "title": "闯关·2",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 4,
+              "questionCount": 4,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-21::panduan.tuxing.shuliang::weakness::3",
+              "kpId": "panduan.tuxing.shuliang",
+              "kpName": "图形推理·数量类",
+              "module": "判断推理",
+              "kind": "weakness",
+              "title": "闯关·3",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 6,
+              "questionCount": 3,
+              "difficulty": 3
+            },
+            {
+              "lessonId": "2026-06-21::panduan.leibi.luoji::practice::4",
+              "kpId": "panduan.leibi.luoji",
+              "kpName": "类比推理·逻辑关系",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·4",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 4,
+              "questionCount": 4,
+              "difficulty": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-06-22",
+      "weekday": 0,
+      "totalMinutes": 59,
+      "slots": [
+        {
+          "slotKind": "morning_commute",
+          "startTime": "08:00",
+          "durationMinutes": 20,
+          "lessons": [
+            {
+              "lessonId": "2026-06-22::yanyu.pianduan.zhutiju::review::0",
+              "kpId": "yanyu.pianduan.zhutiju",
+              "kpName": "片段阅读·主旨概括",
+              "module": "言语理解",
+              "kind": "review",
+              "title": "闯关·0",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 6,
+              "questionCount": 3,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-22::panduan.luoji.bizhan::practice::1",
+              "kpId": "panduan.luoji.bizhan",
+              "kpName": "逻辑判断·必然性推理",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·1",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 7,
+              "questionCount": 3,
+              "difficulty": 3
+            },
+            {
+              "lessonId": "2026-06-22::panduan.leibi.luoji::practice::2",
+              "kpId": "panduan.leibi.luoji",
+              "kpName": "类比推理·逻辑关系",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·2",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 4,
+              "questionCount": 4,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "slotKind": "lunch_break",
+          "startTime": "12:30",
+          "durationMinutes": 20,
+          "lessons": [
+            {
+              "lessonId": "2026-06-22::ziliao.gainian.zengzhanglu::review::3",
+              "kpId": "ziliao.gainian.zengzhanglu",
+              "kpName": "增长率与增长量",
+              "module": "资料分析",
+              "kind": "review",
+              "title": "闯关·3",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 6,
+              "questionCount": 3,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-22::panduan.luoji.kerany::learn::4",
+              "kpId": "panduan.luoji.kerany",
+              "kpName": "逻辑判断·可能性推理",
+              "module": "判断推理",
+              "kind": "learn",
+              "title": "闯关·4",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 7,
+              "questionCount": 3,
+              "difficulty": 3
+            },
+            {
+              "lessonId": "2026-06-22::panduan.leibi.luoji::practice::5",
+              "kpId": "panduan.leibi.luoji",
+              "kpName": "类比推理·逻辑关系",
+              "module": "判断推理",
+              "kind": "practice",
+              "title": "闯关·5",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 4,
+              "questionCount": 4,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "slotKind": "evening_focus",
+          "startTime": "21:00",
+          "durationMinutes": 30,
+          "lessons": [
+            {
+              "lessonId": "2026-06-22::changshi.zhengzhi.shijinping::review::6",
+              "kpId": "changshi.zhengzhi.shijinping",
+              "kpName": "习近平新时代思想",
+              "module": "常识判断",
+              "kind": "review",
+              "title": "闯关·6",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 6,
+              "questionCount": 3,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-22::ziliao.gainian.bizhong::review::7",
+              "kpId": "ziliao.gainian.bizhong",
+              "kpName": "比重与平均数",
+              "module": "资料分析",
+              "kind": "review",
+              "title": "闯关·7",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 6,
+              "questionCount": 3,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-22::shuliang.gongcheng::review::8",
+              "kpId": "shuliang.gongcheng",
+              "kpName": "工程问题",
+              "module": "数量关系",
+              "kind": "review",
+              "title": "闯关·8",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 6,
+              "questionCount": 3,
+              "difficulty": 2
+            },
+            {
+              "lessonId": "2026-06-22::shuliang.paileizuhe::review::9",
+              "kpId": "shuliang.paileizuhe",
+              "kpName": "排列组合",
+              "module": "数量关系",
+              "kind": "review",
+              "title": "闯关·9",
+              "rationale": "根据你的薄弱项与今日时段精选，5 分钟拿下一个高频考点。",
+              "estimatedMinutes": 7,
+              "questionCount": 2,
+              "difficulty": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

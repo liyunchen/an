@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme is a Material3 DayNight shell; Compose drives the real
+         color scheme via KaoGuanTheme. This only needs to exist so the
+         manifest's android:theme resolves and the splash looks clean. -->
+    <style name="Theme.KaoGuanAI" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

@@ -1,0 +1,27 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.env
+
+# --- Editors / OS ---
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Android / Gradle ---
+android_app/.gradle/
+android_app/build/
+android_app/app/build/
+android_app/local.properties
+android_app/captures/
+android_app/.cxx/
+# Wrapper jar is regenerated in CI; don't commit the binary.
+android_app/gradle/wrapper/gradle-wrapper.jar
+*.apk
+*.aab
+*.iml

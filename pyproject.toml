@@ -1,0 +1,22 @@
+[project]
+name = "ai-planner"
+version = "0.1.0"
+description = "AI-powered personalized study plan generator for 行测 (in-service candidates)"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.6",
+    "httpx>=0.27",
+    "python-dotenv>=1.0",
+    "rich>=13.7",
+    "tenacity>=8.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-asyncio>=0.23", "ruff>=0.4"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
