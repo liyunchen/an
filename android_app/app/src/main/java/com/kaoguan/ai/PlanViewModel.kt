@@ -85,15 +85,38 @@ class PlanViewModel(app: Application) : AndroidViewModel(app) {
 
     // ---- diagnostic flow
 
-    /** Score the answers, persist, and queue the result-preview screen. */
+    /** Score the answers, persist, call API to generate plan, and queue the result-preview screen. */
     fun submitDiagnostic(answers: Map<String, Int>) {
         val bank = _state.value.diagnosticBank ?: return
         val result = DiagnosticScorer.score(bank, answers)
         repo.saveDiagnostic(result)
-        _state.value = _state.value.copy(
-            diagnostic = result,
-            showResultPreview = result,
-        )
+
+        // Mark as loading while we hit the API.
+        _state.value = _state.value.copy(loading = true, diagnostic = result)
+
+        viewModelScope.launch {
+            val planResult = repo.generatePlanFromDiagnostic(result)
+            planResult.fold(
+                onSuccess = { plan ->
+                    val seq = repo.lessonSequence(plan)
+                    _state.value = PlanUiState(
+                        loading = false,
+                        plan = plan,
+                        sequence = seq,
+                        completed = repo.completedCount(seq),
+                        diagnosticBank = bank,
+                        diagnostic = result,
+                        showResultPreview = result,
+                    )
+                },
+                onFailure = { e ->
+                    _state.value = _state.value.copy(
+                        loading = false,
+                        error = "生成计划失败：${e.message}",
+                    )
+                }
+            )
+        }
     }
 
     /** User tapped "开始备考" — drop the preview overlay, level map shows next. */

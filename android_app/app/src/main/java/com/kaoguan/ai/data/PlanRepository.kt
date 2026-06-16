@@ -4,6 +4,8 @@ import android.content.Context
 import kotlinx.serialization.decodeFromString
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
+import java.time.LocalDate
+import java.time.format.DateTimeFormatter
 
 /**
  * Loads the study plan shipped in assets and tracks per-lesson completion.
@@ -14,11 +16,17 @@ import kotlinx.serialization.json.Json
  *
  * Diagnostic state lives in the same prefs file under a separate key so we
  * can reset it independently when the user retakes the test.
+ *
+ * API-generated plans: after the user completes the diagnostic, the ViewModel
+ * calls generatePlanFromDiagnostic() which hits the backend and returns a
+ * StudyPlan. For now we still support loading the bundled sample plan as a
+ * fallback (useful for offline dev/testing).
  */
 class PlanRepository(private val context: Context) {
 
     private val json = Json { ignoreUnknownKeys = true }
     private val prefs = context.getSharedPreferences("progress", Context.MODE_PRIVATE)
+    private val apiClient = PlanApiClient()
 
     fun loadPlan(assetName: String = "sample_plan.json"): StudyPlan {
         val text = context.assets.open(assetName).bufferedReader().use { it.readText() }
@@ -28,6 +36,38 @@ class PlanRepository(private val context: Context) {
     fun loadDiagnosticBank(assetName: String = "diagnostic_questions.json"): DiagnosticBank {
         val text = context.assets.open(assetName).bufferedReader().use { it.readText() }
         return json.decodeFromString(DiagnosticBank.serializer(), text)
+    }
+
+    /**
+     * Calls the backend to generate a personalized plan based on the
+     * diagnostic result. Hardcoded time slots + exam date for MVP; a settings
+     * screen would let users customize these.
+     */
+    suspend fun generatePlanFromDiagnostic(
+        diagnostic: DiagnosticResult,
+        examDate: LocalDate = LocalDate.now().plusMonths(3),
+        horizonDays: Int = 7,
+    ): Result<StudyPlan> {
+        // MVP: hardcoded commuter schedule. In production this would come from
+        // a user profile or settings screen.
+        val slots = listOf(
+            TimeSlotReq(kind = "morning_commute", start_hour = 7, start_minute = 30, duration_minutes = 40),
+            TimeSlotReq(kind = "lunch_break", start_hour = 12, start_minute = 0, duration_minutes = 30),
+            TimeSlotReq(kind = "evening_commute", start_hour = 18, start_minute = 0, duration_minutes = 40),
+        )
+
+        val req = GeneratePlanRequest(
+            diagnostic_result = DiagnosticResultReq(
+                module_scores = diagnostic.moduleScores,
+                weakest_modules = diagnostic.weakestModules,
+                estimated_baseline = diagnostic.estimatedBaseline,
+            ),
+            available_slots = slots,
+            exam_date = examDate.format(DateTimeFormatter.ISO_LOCAL_DATE),
+            horizon_days = horizonDays,
+        )
+
+        return apiClient.generatePlan(req)
     }
 
     // ---- diagnostic persistence
