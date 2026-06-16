@@ -6,7 +6,11 @@ import androidx.activity.compose.setContent
 import androidx.activity.viewModels
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -17,14 +21,25 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import com.kaoguan.ai.ui.DiagnosticResultScreen
+import com.kaoguan.ai.ui.DiagnosticScreen
 import com.kaoguan.ai.ui.KaoGuanTheme
 import com.kaoguan.ai.ui.LessonScreen
 import com.kaoguan.ai.ui.LevelMapScreen
 
 /**
- * Single-activity app. Navigation is intentionally tiny (two destinations) for
- * the MVP: the level map and an open lesson. Holding the open-lesson index in
- * state keeps the unlock-gating logic centralized in the ViewModel/repository.
+ * Single-activity app. The screen tree is a small state machine driven by the
+ * ViewModel:
+ *
+ *   loading -> spinner
+ *   error   -> error text
+ *   no diagnostic in prefs -> DiagnosticScreen
+ *   just submitted diagnostic -> DiagnosticResultScreen (one-shot preview)
+ *   open lesson set -> LessonScreen
+ *   else -> LevelMapScreen
+ *
+ * Holding the open-lesson index in this composable keeps unlock-gating logic
+ * centralized in the ViewModel/repository.
  */
 class MainActivity : ComponentActivity() {
 
@@ -40,9 +55,27 @@ class MainActivity : ComponentActivity() {
 
                     when {
                         state.loading -> LoadingBox()
+
                         state.error != null -> Box(
                             Modifier.fillMaxSize(), contentAlignment = Alignment.Center
                         ) { Text("加载失败：${state.error}") }
+
+                        // First launch (or after retake): need to take the test.
+                        state.diagnostic == null && state.diagnosticBank != null -> {
+                            DiagnosticScreen(
+                                bank = state.diagnosticBank!!,
+                                onSubmit = vm::submitDiagnostic,
+                            )
+                        }
+
+                        // Just submitted: show the result summary once.
+                        state.showResultPreview != null -> {
+                            DiagnosticResultScreen(
+                                result = state.showResultPreview!!,
+                                onContinue = vm::acknowledgeDiagnosticResult,
+                            )
+                        }
+
                         state.plan != null -> {
                             val plan = state.plan!!
                             val idx = openIndex
@@ -64,6 +97,14 @@ class MainActivity : ComponentActivity() {
                                     starsOf = vm::starsFor,
                                     isUnlocked = vm::isUnlocked,
                                     onLessonClick = { openIndex = it },
+                                    topBarAction = {
+                                        IconButton(onClick = vm::retakeDiagnostic) {
+                                            Icon(
+                                                Icons.Filled.Refresh,
+                                                contentDescription = "重新测试",
+                                            )
+                                        }
+                                    },
                                 )
                             }
                         }

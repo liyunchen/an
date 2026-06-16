@@ -43,6 +43,7 @@ fun LevelMapScreen(
     starsOf: (String) -> Int,
     isUnlocked: (Int) -> Boolean,
     onLessonClick: (Int) -> Unit,
+    topBarAction: @Composable () -> Unit = {},
 ) {
     val indexOf = remember(sequence) {
         sequence.withIndex().associate { (i, l) -> l.lessonId to i }
@@ -50,7 +51,10 @@ fun LevelMapScreen(
 
     Scaffold(
         topBar = {
-            TopAppBar(title = { Text("考关 AI · 备考闯关", fontWeight = FontWeight.Bold) })
+            TopAppBar(
+                title = { Text("考关 AI · 备考闯关", fontWeight = FontWeight.Bold) },
+                actions = { topBarAction() },
+            )
         },
     ) { padding ->
         LazyColumn(

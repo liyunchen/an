@@ -3,6 +3,9 @@ package com.kaoguan.ai
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
+import com.kaoguan.ai.data.DiagnosticBank
+import com.kaoguan.ai.data.DiagnosticResult
+import com.kaoguan.ai.data.DiagnosticScorer
 import com.kaoguan.ai.data.Lesson
 import com.kaoguan.ai.data.PlanRepository
 import com.kaoguan.ai.data.StudyPlan
@@ -13,12 +16,26 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
+/**
+ * Top-level UI state. The screen the user sees is derived from these flags:
+ *   - loading: still pulling assets / prefs
+ *   - diagnostic == null: needs to take the test
+ *   - showResultPreview != null: just finished, showing the summary
+ *   - otherwise: into the level map
+ *
+ * Holding `showResultPreview` separately from the persisted `diagnostic` lets
+ * us show the result screen on first completion AND on explicit retake,
+ * without showing it on every cold start (which would be annoying).
+ */
 data class PlanUiState(
     val loading: Boolean = true,
     val plan: StudyPlan? = null,
     val sequence: List<Lesson> = emptyList(),
     val completed: Int = 0,
     val error: String? = null,
+    val diagnosticBank: DiagnosticBank? = null,
+    val diagnostic: DiagnosticResult? = null,
+    val showResultPreview: DiagnosticResult? = null,
 )
 
 /**
@@ -37,13 +54,17 @@ class PlanViewModel(app: Application) : AndroidViewModel(app) {
         viewModelScope.launch {
             _state.value = PlanUiState(loading = true)
             try {
-                val plan = withContext(Dispatchers.IO) { repo.loadPlan() }
+                val (plan, bank, diagnostic) = withContext(Dispatchers.IO) {
+                    Triple(repo.loadPlan(), repo.loadDiagnosticBank(), repo.loadDiagnostic())
+                }
                 val seq = repo.lessonSequence(plan)
                 _state.value = PlanUiState(
                     loading = false,
                     plan = plan,
                     sequence = seq,
                     completed = repo.completedCount(seq),
+                    diagnosticBank = bank,
+                    diagnostic = diagnostic,
                 )
             } catch (e: Exception) {
                 _state.value = PlanUiState(loading = false, error = e.message ?: "加载失败")
@@ -60,5 +81,29 @@ class PlanViewModel(app: Application) : AndroidViewModel(app) {
         repo.setStars(lessonId, stars)
         val seq = _state.value.sequence
         _state.value = _state.value.copy(completed = repo.completedCount(seq))
+    }
+
+    // ---- diagnostic flow
+
+    /** Score the answers, persist, and queue the result-preview screen. */
+    fun submitDiagnostic(answers: Map<String, Int>) {
+        val bank = _state.value.diagnosticBank ?: return
+        val result = DiagnosticScorer.score(bank, answers)
+        repo.saveDiagnostic(result)
+        _state.value = _state.value.copy(
+            diagnostic = result,
+            showResultPreview = result,
+        )
+    }
+
+    /** User tapped "开始备考" — drop the preview overlay, level map shows next. */
+    fun acknowledgeDiagnosticResult() {
+        _state.value = _state.value.copy(showResultPreview = null)
+    }
+
+    /** Settings entry point — wipes the persisted result and re-enters the test. */
+    fun retakeDiagnostic() {
+        repo.clearDiagnostic()
+        _state.value = _state.value.copy(diagnostic = null, showResultPreview = null)
     }
 }

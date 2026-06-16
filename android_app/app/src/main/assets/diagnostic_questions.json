@@ -1,0 +1,139 @@
+{
+  "difficultyWeights": {
+    "1": 1.0,
+    "2": 0.9,
+    "3": 0.75
+  },
+  "questions": [
+    {
+      "id": "diag.yanyu.1",
+      "module": "言语理解",
+      "difficulty": 1,
+      "prompt": "“釜底抽薪”最恰当的近义成语是？",
+      "options": [
+        "扬汤止沸",
+        "正本清源",
+        "雪上加霜",
+        "隔靴搔痒"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "diag.yanyu.2",
+      "module": "言语理解",
+      "difficulty": 2,
+      "prompt": "下列句子衔接最连贯的排序是？①因此②技术普及③需要时间④任何新事物",
+      "options": [
+        "④③①②",
+        "④②③①",
+        "①④②③",
+        "④③②①"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "diag.shuliang.1",
+      "module": "数量关系",
+      "difficulty": 2,
+      "prompt": "甲乙两地相距240公里，两车相向而行3小时相遇，速度比3:5，快车速度？",
+      "options": [
+        "30",
+        "48",
+        "50",
+        "60"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "diag.shuliang.2",
+      "module": "数量关系",
+      "difficulty": 3,
+      "prompt": "5个人排成一排，甲乙必须相邻的排法有多少种？",
+      "options": [
+        "24",
+        "48",
+        "96",
+        "120"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "diag.panduan.1",
+      "module": "判断推理",
+      "difficulty": 2,
+      "prompt": "所有的天鹅都是白色的。由此可以推出？",
+      "options": [
+        "有的天鹅不是白色",
+        "存在白色的非天鹅",
+        "没有不是白色的天鹅",
+        "黑天鹅是天鹅"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "diag.panduan.2",
+      "module": "判断推理",
+      "difficulty": 3,
+      "prompt": "“缓刑”定义：对判处一定刑罚的犯罪分子暂不执行。下列属于缓刑的是？",
+      "options": [
+        "张某被判无罪",
+        "李某被判罚款",
+        "王某被判3年暂不执行考验2年",
+        "赵某假释出狱"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "diag.ziliao.1",
+      "module": "资料分析",
+      "difficulty": 1,
+      "prompt": "某年GDP为100亿，同比增长25%，则上年GDP约为？",
+      "options": [
+        "75亿",
+        "80亿",
+        "125亿",
+        "133亿"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "diag.ziliao.2",
+      "module": "资料分析",
+      "difficulty": 2,
+      "prompt": "现期比重为40%，部分增速高于整体增速，则比重相比基期？",
+      "options": [
+        "上升",
+        "下降",
+        "不变",
+        "无法判断"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "diag.changshi.1",
+      "module": "常识判断",
+      "difficulty": 1,
+      "prompt": "我国现行宪法是哪一年颁布的？",
+      "options": [
+        "1949年",
+        "1954年",
+        "1982年",
+        "1999年"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "diag.changshi.2",
+      "module": "常识判断",
+      "difficulty": 2,
+      "prompt": "下列属于宏观经济政策中财政政策工具的是？",
+      "options": [
+        "存款准备金率",
+        "公开市场操作",
+        "政府税收",
+        "再贴现率"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}
